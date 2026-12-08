@@ -1,5 +1,7 @@
 # Animus theme registry
 
+> The active registry has moved to [AuraBit/animus-theme-registry](https://github.com/AuraBit/animus-theme-registry). Submit themes there. This archived catalog and its releases remain available to older Animus builds.
+
 This repository hosts the reviewed theme index used by **Animus → Settings → Themes → Community catalog**.
 
 ## Submit or update a theme
